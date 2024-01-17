@@ -1,0 +1,1 @@
+![Etsy Database Clone Schema](https://cdn.discordapp.com/attachments/1187515837817557065/1197297325576568872/Etsy_Schema.png?ex=65bac107&is=65a84c07&hm=03c0912af041a9f1e4b3b4c21624dc0e5ae7dd200a882fc03e548537affe2735&)
