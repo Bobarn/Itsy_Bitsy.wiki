@@ -1,1 +1,1 @@
-![Etsy Database Clone Schema](https://cdn.discordapp.com/attachments/1187515837817557065/1201425997543776356/Screenshot_2024-01-28_231739.png?ex=65c9c627&is=65b75127&hm=505278a49009ca7b1961d6ff9a29f28634fd48667bc5c9d6aec6da860da54270&)
+![Etsy Database Clone Schema](https://cdn.discordapp.com/attachments/1187515837817557065/1201426581864857652/Screenshot_2024-01-28_232008.png?ex=65c9c6b2&is=65b751b2&hm=e0043a752832cfd60151b36ed0ada30bdeacfe8190424baa142667b6df3e004c&)
